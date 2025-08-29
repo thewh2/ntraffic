@@ -1,0 +1,16 @@
+{
+    "id": "afd575ca-5560-4b80-a140-69b86ac1567b",
+    "version": "0.0.1",
+    "requiredApiVersion": "^1.44.0",
+    "iconFile": "icon.png",
+    "author": {
+        "name": "Dinesh Adhikari",
+        "homepage": "https://github.com/Dadhikari9860",
+        "support": "https://github.com/Dadhikari9860"
+    },
+    "name": "MiniApp-N-Traffic",
+    "nameSlug": "miniapp-n-traffic",
+    "classFile": "MiniAppNTrafficApp.ts",
+    "description": "This is mini app for n-traffic",
+    "implements": []
+}
